@@ -1,0 +1,169 @@
+{
+  "input_file": "OneLine-release.aab",
+  "sha256": "c968d74865e2252ba16fb1da3b042f8501cd1fc1a88be65a91a9b652d42c802c",
+  "file_count": 546,
+  "manifest": {
+    "package": "com.OneLineMNG.OneLine",
+    "versionCode": "1",
+    "versionName": "1.0.0",
+    "compileSdkVersion": "36",
+    "minSdkVersion": "24",
+    "targetSdkVersion": "36"
+  },
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.BIND_JOB_SERVICE",
+    "android.permission.DUMP",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE"
+  ],
+  "framework": "Flutter (Dart AOT native libraries)",
+  "architectures": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "source_file_references": [
+    "package:one_line/core/constants/app_colors.dart",
+    "package:one_line/core/constants/app_strings.dart",
+    "package:one_line/core/constants/iap_constants.dart",
+    "package:one_line/core/navigation/app_navigator.dart",
+    "package:one_line/core/services/billing_service.dart",
+    "package:one_line/core/services/iap_config_service.dart",
+    "package:one_line/core/services/notification_service.dart",
+    "package:one_line/core/services/storage_service.dart",
+    "package:one_line/main.dart",
+    "package:one_line/models/app_theme_preset.dart",
+    "package:one_line/models/line_entry.dart",
+    "package:one_line/models/shop_coin_event.dart",
+    "package:one_line/models/shop_item.dart",
+    "package:one_line/providers/journal_provider.dart",
+    "package:one_line/providers/lock_provider.dart",
+    "package:one_line/providers/shop_provider.dart",
+    "package:one_line/providers/theme_provider.dart",
+    "package:one_line/screens/compose/compose_screen.dart",
+    "package:one_line/screens/home/home_screen.dart",
+    "package:one_line/screens/home/settings_screen.dart",
+    "package:one_line/screens/lock/lock_screen.dart",
+    "package:one_line/screens/month/month_screen.dart",
+    "package:one_line/screens/onboarding/onboarding_screen.dart",
+    "package:one_line/screens/privacy_policy_screen.dart",
+    "package:one_line/screens/replay/replay_screen.dart",
+    "package:one_line/screens/shop/shop_screen.dart",
+    "package:one_line/screens/splash_screen.dart",
+    "package:one_line/widgets/ad_banner.dart",
+    "package:one_line/widgets/app_scaffold.dart",
+    "package:one_line/widgets/app_toast.dart",
+    "package:one_line/widgets/app_ui.dart",
+    "package:one_line/widgets/coin_balance_chip.dart",
+    "package:one_line/widgets/coin_notification.dart",
+    "package:one_line/widgets/coin_purchase_sheet.dart",
+    "package:one_line/widgets/coin_reward_listener.dart",
+    "package:one_line/widgets/ink_chrome.dart",
+    "package:one_line/widgets/week_ink.dart"
+  ],
+  "preference_key_strings": [
+    "ol_active_background",
+    "ol_active_skin",
+    "ol_active_theme",
+    "ol_bio_on",
+    "ol_coins",
+    "ol_day_reward_count",
+    "ol_day_reward_date",
+    "ol_debug_grant_1000",
+    "ol_demo_seed_v1",
+    "ol_enabled_items",
+    "ol_entries",
+    "ol_first_purchase_bonus_used",
+    "ol_iap_remote_config",
+    "ol_last_daily_reward",
+    "ol_last_spin_date",
+    "ol_last_streak_date",
+    "ol_lock_on",
+    "ol_login_streak",
+    "ol_onboarded",
+    "ol_owned_items",
+    "ol_pack_1",
+    "ol_pack_10",
+    "ol_pack_2",
+    "ol_pack_3",
+    "ol_pack_4",
+    "ol_pack_5",
+    "ol_pack_6",
+    "ol_pack_7",
+    "ol_pack_8",
+    "ol_pack_9",
+    "ol_pin_hash",
+    "ol_processed_purchases",
+    "ol_reminders",
+    "ol_remove_ads",
+    "ol_theme_mode"
+  ],
+  "iap_product_ids": [
+    "ol_pack_1",
+    "ol_pack_2",
+    "ol_pack_3",
+    "ol_pack_4",
+    "ol_pack_5",
+    "ol_pack_6",
+    "ol_pack_7",
+    "ol_pack_8",
+    "ol_pack_9",
+    "ol_pack_10"
+  ],
+  "remote_config_urls": [
+    "https://api2.blwsmartware.net/R244.json"
+  ],
+  "font_families_detected": [
+    "Outfit",
+    "PlayfairDisplay"
+  ],
+  "exact_assets": {
+    "base/assets/flutter_assets/assets/icon_foreground.png": {
+      "bytes": 22781,
+      "sha256": "dee084d9d1ba5993e8798c79b3e073e3bad6bcd1e6809842c6b0c90be7929f56"
+    },
+    "base/assets/flutter_assets/assets/logo.png": {
+      "bytes": 39736,
+      "sha256": "df9464b5569dda8d6317c982efc50a0bd64ba2ec3d106dfc6da6809f85ea25a7"
+    },
+    "base/res/mipmap-hdpi-v4/ic_launcher.png": {
+      "bytes": 2509,
+      "sha256": "17ea42f89c9717ff19b8fd3eee68e1493baa45e904adf0df08dd2327daaf691e"
+    },
+    "base/res/mipmap-ldpi-v4/ic_launcher.png": {
+      "bytes": 1633,
+      "sha256": "9cf6598dd46c1e830a4db88f37f825cc6304680869d2ddb4e8510024c442f5c4"
+    },
+    "base/res/mipmap-mdpi-v4/ic_launcher.png": {
+      "bytes": 1374,
+      "sha256": "45407e1cfcd126b9fb8a252cdd5235716c3803f0adbd0e370998f80dc864c8ad"
+    },
+    "base/res/mipmap-xhdpi-v4/ic_launcher.png": {
+      "bytes": 2937,
+      "sha256": "3f08dbf16e05d79605f0963f167ea8e4cab4e29e37c37ad34f9e02f144ebb202"
+    },
+    "base/res/mipmap-xxhdpi-v4/ic_launcher.png": {
+      "bytes": 5262,
+      "sha256": "4bf58164b45df2bd7520f359d6158fd0794df7aaf339ca5af5e01e72f7f45ddd"
+    },
+    "base/res/mipmap-xxxhdpi-v4/ic_launcher.png": {
+      "bytes": 6050,
+      "sha256": "58b2a64fb85d0357d40d9c93ff97f6e2fd37bd0c3667048b893be37963f5b9c2"
+    }
+  },
+  "native_debug_symbol_files": [
+    "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libapp.so.sym",
+    "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libapp.so.sym",
+    "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libapp.so.sym"
+  ],
+  "limits": [
+    "Source file names and symbols are not original Dart source files.",
+    "No original signing private key is contained in the AAB.",
+    "This inspection does not access the Play Console or user journal data."
+  ]
+}

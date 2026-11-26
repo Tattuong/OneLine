@@ -1,0 +1,40 @@
+name: one_line
+description: OneLine — a private, one-sentence journal. Reconstructed from the owner's release and references.
+publish_to: none
+version: 1.0.1+2
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: 2.5.5
+  image_picker: 1.2.4
+  path_provider: 2.1.6
+  in_app_purchase: 3.3.1
+  in_app_purchase_android: 0.5.5
+  local_auth: 2.3.0
+  flutter_local_notifications: 18.0.1
+  flutter_timezone: 4.1.1
+  timezone: 0.10.1
+  intl: 0.20.2
+  crypto: 3.0.7
+  http: ^1.2.2
+  characters: ^1.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/recovered/logo.png
+    - assets/recovered/icon_foreground.png
+  fonts:
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay.ttf
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit.ttf

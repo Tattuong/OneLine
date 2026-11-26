@@ -1,0 +1,22 @@
+{
+  "apk_file": "OneLine-Preview-arm64.apk",
+  "bytes": 86205155,
+  "sha256": "2bb6f9e44b72bab096d5e7d5c0449f0fe4c52b6f74a05fdf7dadbc7f314e2b5e",
+  "abis": [
+    "arm64-v8a"
+  ],
+  "manifest_badging": [
+    "package: name='com.OneLineMNG.OneLine.recovered.preview' versionCode='2002' versionName='1.0.1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "minSdkVersion:'24'",
+    "targetSdkVersion:'36'",
+    "application-label:'OneLine Preview'",
+    "native-code: 'arm64-v8a'"
+  ],
+  "signature_verification": "passed",
+  "signer": [
+    "Signer #1 certificate DN: C=US, O=Android, CN=Android Debug",
+    "Signer #1 certificate SHA-256 digest: bab6ebd67be444824e83da000aaaeb58eafae55ee099a72e99ae5e3204d07b93",
+    "Signer #1 certificate SHA-1 digest: 8d344005c2fd914adf18c4051a20639d934fcdd5",
+    "Signer #1 certificate MD5 digest: 43ae43e7156f3c7698be9fdcf1c39694"
+  ]
+}

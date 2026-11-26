@@ -1,0 +1,4 @@
+storeFile=/absolute/path/to/your-upload-key.jks
+storePassword=YOUR_LOCAL_PASSWORD
+keyAlias=YOUR_ALIAS
+keyPassword=YOUR_LOCAL_PASSWORD
